@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background-color: whitesmoke;
+   line-height: 1.6;
+
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #3399FF, #9cf);
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero h3 {
+    font-weight: normal;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.hero p {
+    max-width: 500px;
+    margin: 0 auto 20px;
+}
+p{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+
+h4{
+    text-align: center;
+}
+.skills {
+    text-align: center;
+}
+
+
+.btns a {
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    display: inline-block;
+    background-color: #007BFF;
+    color: white;
+    transition: 0.3s;
+}
+.btns a:hover {
+    transform: scale(1.05);
+   
+
+}
+
+
+.card {
+    background-color: white;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    color: #007BFF;
+}
+
+.skills span {
+    display: inline-block;
+    background-color: #007BFF;
+    color: white;
+    padding: 5px 10px;
+    margin: 5px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.project {
+    margin-bottom: 20px;
+}
+
+.project h4 {
+    color: #333;
+    margin-bottom: 5px;
+    
+}
+
+.project p {
+    color: #555;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #007BFF;
+    color: white;
+    margin-top: 40px;
+}
+
+
+
